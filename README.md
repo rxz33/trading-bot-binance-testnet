@@ -90,7 +90,7 @@ Avg Price: N/A
 
 ## Logging
 
-The application logs locally in trading.log:
+The application logs:
 * Order request payloads
 * Raw Binance API responses
 * Validation and API errors
@@ -118,9 +118,10 @@ To ensure a working and verifiable submission, Binance Spot Testnet was used to 
 
 The codebase is structured so Futures endpoints can be integrated with minimal changes once programmatic Futures Testnet access is restored.
 
+---
 
+## Project Structure
 ```
-Project Structure
 trading_bot/
 ├── bot/
 │   ├── client.py
